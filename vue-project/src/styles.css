@@ -1,2 +1,44 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme{
+    --color-alf-blue: rgb(0, 167, 181);
+}
+
+@layer base {
+    @font-face {
+        font-family: "Roboto";
+        font-weight: normal;
+        font-display: swap;
+        src: local("Roboto"), url('@/skrifttyper/Roboto/Roboto-Regular.ttf');
+    }
+
+    @font-face {
+        font-family: "Roboto Condensed";
+        font-weight: normal;
+        font-display: swap;
+        src: local("Roboto Condensed"), url('@/skrifttyper/Roboto_Condensed/RobotoCondensed-Regular.ttf');
+    }
+
+    @font-face {
+        font-family: "Roboto Mono";
+        font-weight: normal;
+        font-display: swap;
+        src: local("Roboto Mono"), url('@/skrifttyper/Roboto_Mono/RobotoMono-Regular.ttf');
+    }
+
+
+
+    body {
+
+    }
+
+    header {
+
+    }
+
+    footer {
+
+    }
+}

@@ -12,6 +12,9 @@ import {} from '@fortawesome/free-brands-svg-icons'
 // FontAwesome component
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 
+// Import styles
+import '@/styles.css'
+
 // Add icons to the library
 library.add(
 	faHouse,
